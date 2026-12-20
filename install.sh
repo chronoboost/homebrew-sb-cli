@@ -53,3 +53,4 @@ fi
 
 echo "sb v${VERSION} installed successfully"
 sb version
+echo "Next: make an API key at https://skills.chronoboost.com/settings, then run: sb auth <key>"

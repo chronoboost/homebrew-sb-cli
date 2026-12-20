@@ -54,6 +54,7 @@ try {
 
     Write-Host "sb v$version installed successfully"
     & (Join-Path $installDir $Binary) version
+    Write-Host "Next: make an API key at https://skills.chronoboost.com/settings, then run: sb auth <key>"
 }
 finally {
     Remove-Item -Recurse -Force $tmpDir -ErrorAction SilentlyContinue
