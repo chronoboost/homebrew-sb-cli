@@ -1,27 +1,27 @@
 class Sb < Formula
-  desc "CLI for SkillsBin, a private library for AI agent skills"
-  homepage "https://skills.chronoboost.com"
-  version "2026.12.20"
+  desc "CLI for Caddy, a private library for AI agents"
+  homepage "https://caddy.chronoboost.com"
+  version "2026.12.28"
 
   on_macos do
     on_arm do
-      url "https://github.com/chronoboost/homebrew-sb-cli/releases/download/v2026.12.20/sb_darwin_arm64.tar.gz"
-      sha256 "067818f408ad080ada187170111f40e1da572596b989205daf4828717203188c"
+      url "https://github.com/chronoboost/homebrew-sb-cli/releases/download/v2026.12.28/sb_darwin_arm64.tar.gz"
+      sha256 "96cdd01c26573b2d49d1ee9048fc8bf1b1c4fa0b7f47386722da60f74a9a2cd3"
     end
     on_intel do
-      url "https://github.com/chronoboost/homebrew-sb-cli/releases/download/v2026.12.20/sb_darwin_amd64.tar.gz"
-      sha256 "0a1bfd96077ad647aaa1c29625ffe74e3a027d7d1454f19947860fa460e57e0c"
+      url "https://github.com/chronoboost/homebrew-sb-cli/releases/download/v2026.12.28/sb_darwin_amd64.tar.gz"
+      sha256 "32db2e536cbc917f08ea728b60d19c2535ddf8b645e85a462a089f415606a5cd"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/chronoboost/homebrew-sb-cli/releases/download/v2026.12.20/sb_linux_arm64.tar.gz"
-      sha256 "2bdb65b1b9048926cd1f2590546b35f4f349eac553a00f4262fe0a267bf840d4"
+      url "https://github.com/chronoboost/homebrew-sb-cli/releases/download/v2026.12.28/sb_linux_arm64.tar.gz"
+      sha256 "c0a5d78668b6eee2d4fb1d93c7479a8931a7f10ef3e7f54b5c9039cbafa6cfc0"
     end
     on_intel do
-      url "https://github.com/chronoboost/homebrew-sb-cli/releases/download/v2026.12.20/sb_linux_amd64.tar.gz"
-      sha256 "6e9e62a0d05785b1dfcad0d539f629e0d82d365dbb604e38164403f3a5eb6618"
+      url "https://github.com/chronoboost/homebrew-sb-cli/releases/download/v2026.12.28/sb_linux_amd64.tar.gz"
+      sha256 "30ab60e2361620114049a1c138e108a1b44661a23da9732ee26665cc740acfa3"
     end
   end
 
